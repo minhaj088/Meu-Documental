@@ -26,7 +26,8 @@ pageTheme:
       mobile: 10px
       tablet: 10px
       desktop: 10px
-pageInclude: null
+pageInclude:
+  mainSlug: example
 modules: []
 components:
   - type: Group
