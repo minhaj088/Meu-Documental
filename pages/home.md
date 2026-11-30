@@ -90,14 +90,14 @@ components:
     txtColor: Secondary
     customTxtColor: ''
     bgColor: Secondary
-    customBgColor: ''
+    customBgColor: '#692b2bff'
     backgroundMedia:
       - type: backgroundImage
         imgSrc: /uploads/screenshot-2026-07-18-at-12.26.08-pm.png
     overlay: dark
     components:
       - type: ImageBlock
-        wideImage: false
+        wideImage: true
         src: /uploads/arqueological-remains_05.jpg
         alt: ''
         description: ''
