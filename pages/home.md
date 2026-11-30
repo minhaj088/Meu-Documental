@@ -41,7 +41,7 @@ components:
     bgColor: Secondary
     customBgColor: ''
     backgroundMedia: []
-    overlay: ''
+    overlay: light
     components:
       - type: Columns
         paddingTop: false
@@ -79,4 +79,20 @@ components:
                 text: Guia de Instalação & Uso
               icon: ''
               size: ''
+  - type: Group
+    id: '001'
+    shortTitle: uttara killing
+    longTitle: uttara killing title
+    description: uttara killing
+    showInMenu: true
+    animations: true
+    txtColor: Secondary
+    customTxtColor: ''
+    bgColor: Secondary
+    customBgColor: ''
+    backgroundMedia:
+      - type: backgroundImage
+        imgSrc: /uploads/screenshot-2026-07-18-at-12.26.08-pm.png
+    overlay: none
+    components: []
 ---
