@@ -85,7 +85,7 @@ components:
     shortTitle: uttara killing
     longTitle: uttara killing title
     description: uttara killing
-    showInMenu: true
+    showInMenu: false
     animations: true
     txtColor: Secondary
     customTxtColor: ''
