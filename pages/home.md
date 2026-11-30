@@ -94,6 +94,11 @@ components:
     backgroundMedia:
       - type: backgroundImage
         imgSrc: /uploads/screenshot-2026-07-18-at-12.26.08-pm.png
-    overlay: none
-    components: []
+    overlay: dark
+    components:
+      - type: ImageBlock
+        wideImage: false
+        src: /uploads/arqueological-remains_05.jpg
+        alt: ''
+        description: ''
 ---
