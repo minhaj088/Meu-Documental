@@ -1,0 +1,645 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400625,
+     23.86904
+    ]
+   },
+   "properties": {
+    "sl": 1,
+    "name": "Abdur Rouf",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "BNS Center, Uttara",
+    "police_station": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400278,
+     23.868639
+    ]
+   },
+   "properties": {
+    "sl": 2,
+    "name": "Sajib Sarker",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Bus Stand Footover Bridge",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.402889,
+     23.868083
+    ]
+   },
+   "properties": {
+    "sl": 3,
+    "name": "Jahiduzzaman Tanvin",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "Agora, Uttara 6 Branch, Azampur",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400389,
+     23.867528
+    ]
+   },
+   "properties": {
+    "sl": 4,
+    "name": "Md Asif Hasan",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "BNS Centre, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400583,
+     23.868833
+    ]
+   },
+   "properties": {
+    "sl": 5,
+    "name": "Mahmudul Hasan Rijbi",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Rajlakshmi Over Bridge",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400472,
+     23.867056
+    ]
+   },
+   "properties": {
+    "sl": 6,
+    "name": "Md Mokhleshur Rahman (Durjoy)",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "APC",
+    "perpetrator": "Police",
+    "location": "Uttara East Police Station, Azampur",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.399611,
+     23.867917
+    ]
+   },
+   "properties": {
+    "sl": 7,
+    "name": "Md Sabbir Hossain",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Rajlokkhi Complex",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400139,
+     23.867722
+    ]
+   },
+   "properties": {
+    "sl": 8,
+    "name": "Md Shakil Hossen",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "BNS Center",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.398472,
+     23.867639
+    ]
+   },
+   "properties": {
+    "sl": 9,
+    "name": "Mir Mahfuzur Rahman Mugdho",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Railgate / Rabindra Sarani",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400444,
+     23.868389
+    ]
+   },
+   "properties": {
+    "sl": 10,
+    "name": "Rahat Hossen Shorif",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "BNS Center",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400444,
+     23.868389
+    ]
+   },
+   "properties": {
+    "sl": 11,
+    "name": "Sheikh Fahmin Zafar",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "Uttara East Police Station, Azampur",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.399556,
+     23.867778
+    ]
+   },
+   "properties": {
+    "sl": 12,
+    "name": "Md Tajul Islam",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Central Jame Mosque",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.4,
+     23.8655
+    ]
+   },
+   "properties": {
+    "sl": 13,
+    "name": "Zakaria Hasan",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Bus Stand Overpass",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400806,
+     23.868
+    ]
+   },
+   "properties": {
+    "sl": 14,
+    "name": "Md Ali Hosen",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "Road 16, Rajlokkhi",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400056,
+     23.867833
+    ]
+   },
+   "properties": {
+    "sl": 15,
+    "name": "Hafej Md Jasim Uddin",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "Sector 9, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.405583,
+     23.874722
+    ]
+   },
+   "properties": {
+    "sl": 16,
+    "name": "Md. Jasim (JSS)",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Alaol Avenue",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400417,
+     23.868306
+    ]
+   },
+   "properties": {
+    "sl": 17,
+    "name": "Md Asadullah",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Bridge",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.3965,
+     23.86775
+    ]
+   },
+   "properties": {
+    "sl": 18,
+    "name": "Md Assadullah",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Shotgun (lethal)",
+    "perpetrator": "Awami League",
+    "location": "BNS Centre",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.40025,
+     23.868722
+    ]
+   },
+   "properties": {
+    "sl": 19,
+    "name": "Md Bokul Miya",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Shah Kabir Mazar Road",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.403444,
+     23.871
+    ]
+   },
+   "properties": {
+    "sl": 20,
+    "name": "Md Jobair Bepary",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Sector 13, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.396556,
+     23.867694
+    ]
+   },
+   "properties": {
+    "sl": 21,
+    "name": "Md Sabbir Islam Sakib",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Shotgun (lethal)",
+    "perpetrator": "Awami League",
+    "location": "Sector 7, Uttara",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400944,
+     23.876472
+    ]
+   },
+   "properties": {
+    "sl": 22,
+    "name": "Md Jakir Hossain",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "BNS Center, Azampur",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.396417,
+     23.876333
+    ]
+   },
+   "properties": {
+    "sl": 23,
+    "name": "Nayeema Sultana",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Sector 9, Road 5",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.3965,
+     23.872833
+    ]
+   },
+   "properties": {
+    "sl": 24,
+    "name": "Ridowan Sharif Riyad (Joy)",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Road 9, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400306,
+     23.869667
+    ]
+   },
+   "properties": {
+    "sl": 25,
+    "name": "Robiul Islam Rokib",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Shahjalal Avenue",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400389,
+     23.873944
+    ]
+   },
+   "properties": {
+    "sl": 26,
+    "name": "Sadik",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Azampur Bus Stand",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.400306,
+     23.869444
+    ]
+   },
+   "properties": {
+    "sl": 27,
+    "name": "Amirul Islam",
+    "date": "18 Jul 2024",
+    "day": "18jul",
+    "weapon": "Rubber",
+    "perpetrator": "Police",
+    "location": "Azampur, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.399722,
+     23.874667
+    ]
+   },
+   "properties": {
+    "sl": 29,
+    "name": "Al Amin Kholifa",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Uttara House Building",
+    "police_station": "Uttara West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.4,
+     23.865056
+    ]
+   },
+   "properties": {
+    "sl": 30,
+    "name": "Babul",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Sector 7, Uttara",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.399278,
+     23.874472
+    ]
+   },
+   "properties": {
+    "sl": 31,
+    "name": "Md Nuru",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "Uttara House Building",
+    "police_station": "Uttara East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.3964305,
+     23.8749727
+    ]
+   },
+   "properties": {
+    "sl": 32,
+    "name": "Bahar Hafez Habibullah",
+    "date": "20 Jul 2024",
+    "day": "20jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "(pin: Bikrampur Bhagyakul Hotel)",
+    "police_station": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.401111,
+     23.877722
+    ]
+   },
+   "properties": {
+    "sl": 33,
+    "name": "Faisal Sarkar",
+    "date": "19 Jul 2024",
+    "day": "19jul",
+    "weapon": "Lethal",
+    "perpetrator": "Police",
+    "location": "",
+    "police_station": "Uttara West"
+   }
+  }
+ ]
+}
